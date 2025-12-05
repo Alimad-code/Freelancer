@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Freelancer (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Freelancer (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
